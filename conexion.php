@@ -1,6 +1,6 @@
 <?php
     $servidor="localhost";
-    $baseDatos="escuela_crud";
+    $baseDatos="encuesta_moviles";
     // mucho cuidado en esta parte: en caso de usar diferentes credenciales, hay
     // que cambiarlas, si no, ya cagaste :v
     $usuario="root";
