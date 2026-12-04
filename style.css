@@ -10,7 +10,7 @@
 }
 
 body{
-    background-color: #0f1780;
+    background-color: #800f77;
     font-family: 'Fredoka', sans-serif;
 }
 
@@ -20,19 +20,20 @@ button, .boton{
     margin-top: 15px;
     border: none;
     border-radius: 5px;
-    background: #2457a7;
+    background: #9c24a7;
     color: white;
     text-decoration: none;
     cursor: pointer;
 }
 
-h1 {
+h3 {
     text-align: center;
-    color: #3cac99;
+    color: #b05ac2;
 }
 
 label, .etiqueta{
     display: block;
     margin-top: 12px;
     font-weight: bold;
+    color: #b05ac2;
 }
