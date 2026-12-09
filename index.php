@@ -26,6 +26,13 @@
         </select>
         <br><br>
         <label class="etiqueta">Escolaridad</label>
+        <select name="sexo" required>
+            <option value="">Seleccione</option>
+            <option value="prim">Primaria</option>
+            <option value="secu">Secundaria</option>
+            <option value="bach">Bachillerato</option>
+            <option value="uni">Universidad</option>
+        </select>
         <br><br>
         <label class="etiqueta">Horas en general</label>
         <input type="text" required>
