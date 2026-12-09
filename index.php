@@ -9,6 +9,7 @@
 <body>
     <!-- Yo sé que no hay ningún archivo de html, pero con esto demuestro lo
     que aprendí en mis clases de html :D -->
+    <img class="imagen_lya" src="imagenes/lya_en_el_celular" alt="">
     <h2>Encuesta sobre el uso de los celulares</h2>
     <p>Esta encuesta tiene como objetivo saber qué tanto tiempo usan los jóvenes sus celulares</p>
     <p>Por ende, se te va a preguntar cosas como tu edad, las horas que

@@ -37,3 +37,12 @@ label, .etiqueta{
     font-weight: bold;
     color: #b05ac2;
 }
+
+.navegacion{
+    display: flex;
+    position: fixed;
+}
+
+.imagen_lya{
+    width: 15px;
+}
