@@ -26,7 +26,7 @@
         </select>
         <br><br>
         <label class="etiqueta">Escolaridad</label>
-        <select name="sexo" required>
+        <select name="escolaridad" required>
             <option value="">Seleccione</option>
             <option value="prim">Primaria</option>
             <option value="secu">Secundaria</option>
@@ -34,12 +34,12 @@
             <option value="uni">Universidad</option>
         </select>
         <br><br>
-        <label class="etiqueta">Horas en general</label>
+        <label class="etiqueta">¿Cuántas horas sueles pasar en el celular en general?</label>
         <input type="text" required>
         <br><br>
-        <label class="etiqueta">Horas en apps productivas</label>
+        <label class="etiqueta">¿Cuántas horas pasas en apps productivas?</label>
         <input type="text" required>
-        <label class="etiqueta">Horas en apps no productivas</label>
+        <label class="etiqueta">¿Cuántas horas pasas en apps no productivas (redes como Instagram, Tiktok, etc.)?</label>
         <input type="text" required>
         <br><br>
         <button type="submit" class="boton">Terminar encuesta</button>
