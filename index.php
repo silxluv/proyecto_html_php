@@ -7,13 +7,42 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
-        <!-- Yo sé que no hay ningún archivo de html, pero con esto demuestro lo
-        que aprendí en mis clases de html :D -->
-        <h2>Encuesta sobre el uso de los celulares</h2>
-        <p>Esta encuesta tiene como objetivo saber qué tanto tiempo usan los jóvenes sus celulares</p>
-        <p>Por ende, se te va a preguntar cosas como tu edad, las horas que
-        pasas en apps productivas, no productivas y en general.</p>
-    </main>
+    <!-- Yo sé que no hay ningún archivo de html, pero con esto demuestro lo
+    que aprendí en mis clases de html :D -->
+    <h2>Encuesta sobre el uso de los celulares</h2>
+    <p>Esta encuesta tiene como objetivo saber qué tanto tiempo usan los jóvenes sus celulares</p>
+    <p>Por ende, se te va a preguntar cosas como tu edad, las horas que
+    pasas en apps productivas, no productivas y en general.</p>
+
+    <form action="listar.php" method="POST">
+        <label class="etiqueta">Edad</label>
+        <input type="text" required>
+        <br><br>
+        <label class="etiqueta">Sexo</label>
+        <select name="sexo" required>
+            <option value="">Seleccione</option>
+            <option value="masculino">Masculino</option>
+            <option value="femenino">Femenino</option>
+        </select>
+        <br><br>
+        <label class="etiqueta">Escolaridad</label>
+        <select name="sexo" required>
+            <option value="">Seleccione</option>
+            <option value="prim">Primaria</option>
+            <option value="secu">Secundaria</option>
+            <option value="bach">Bachillerato</option>
+            <option value="uni">Universidad</option>
+        </select>
+        <br><br>
+        <label class="etiqueta">Horas en general</label>
+        <input type="text" required>
+        <br><br>
+        <label class="etiqueta">Horas en apps productivas</label>
+        <input type="text" required>
+        <label class="etiqueta">Horas en apps no productivas</label>
+        <input type="text" required>
+        <br><br>
+        <button type="submit" class="boton">Terminar encuesta</button>
+    </form>
 </body>
 </html>
