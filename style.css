@@ -10,7 +10,7 @@
 }
 
 body{
-    background-color: #800f77;
+    background-color: #f0d2ed;
     font-family: 'Fredoka', sans-serif;
 }
 
@@ -28,14 +28,14 @@ button, .boton{
 
 h3 {
     text-align: center;
-    color: #b05ac2;
+    color: #800f77;
 }
 
 label, .etiqueta{
     display: block;
     margin-top: 12px;
     font-weight: bold;
-    color: #b05ac2;
+    color: #5c0f55;
 }
 
 .navegacion{
@@ -45,4 +45,28 @@ label, .etiqueta{
 
 .imagen_lya{
     width: 15px;
+}
+
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+.formulario{
+    background-color: #d3c9d2;
+    width: min(60 rem, 100%);
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.formulario fieldset{
+    border: none;
+}
+.formulario legend{
+    text-align: center;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    color: #ca9cc6;
 }
