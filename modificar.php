@@ -72,19 +72,19 @@
     <h3>Editar una respuesta</h3>
 
     <form method="POST">
-        <label>Edad</label>
+        <label class="etiqueta">Edad</label>
         <input type="text" name="edad" value="<?= e($encuestado["edad"]) ?>" required>
-        <label>Sexo</label>
+        <label class="etiqueta">Sexo</label>
         <input type="text" name="sexo" value="<?= e($encuestado["sexo"]) ?>" required>
-        <label>Escolaridad</label>
+        <label class="etiqueta">Escolaridad</label>
         <input type="text" name="escolaridad" value="<?= e($encuestado["escolaridad"]) ?>" required>
-        <label>Horas que pasas en el celular en general</label>
+        <label class="etiqueta">Horas que pasas en el celular en general</label>
         <input type="text" name="horasGral" value="<?= e($encuestado["horasGral"]) ?>" required>
-        <label>Horas que pasas en apps productivas</label>
+        <label class="etiqueta">Horas que pasas en apps productivas</label>
         <input type="text" name="horasAppsProd" value="<?= e($encuestado["horasAppsProd"]) ?>" required>
-        <label>Horas que pasas en apps no productivas</label>
+        <label class="etiqueta">Horas que pasas en apps no productivas</label>
         <input type="text" name="horasAppsNoProd" value="<?= e($encuestado["horasAppsNoProd"]) ?>" required>
-        <button type="submit">Guardar cambios</button>
+        <button type="submit" class="boton">Guardar cambios</button>
     </form>
 
     <a class="boton" href="listar.php">Cancelar</a>
