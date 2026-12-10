@@ -11,7 +11,7 @@
 
         $sql = "INSERT INTO encuestados
                 (edad, sexo, escolaridad, horasGral, horasAppsProd, horasAppsNoProd)
-                VALUES (?, ?, ?, ?)";
+                VALUES (?, ?, ?, ?, ?, ?)";
 
         try{
             $consulta=$conexion->prepare($sql);
@@ -30,7 +30,7 @@
             if ($e->getcode() === "23000"){
                 exit("Ya respondiste con los mismos datos");
             }
-            exit("No fue posible guardar los datos");
+            exit("No fue posible guardar el progreso");
         }
     }
 ?>

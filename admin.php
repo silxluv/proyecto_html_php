@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Document</title>
+    <title>Panel de admin</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,6 +11,7 @@
     </main>
     <nav class="navegacion" aria-label="Navegacion principal">
         <ul>
+            <li><a href="listar.php">Ver respuestas de los encuestados</a></li>
             <li><a href="index.html">Encuesta</a></li>
             <li><a href="agregar.php">Agregar</a></li>
             <li><a href="eliminar.php">Eliminar</a></li>
