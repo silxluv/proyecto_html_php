@@ -12,7 +12,7 @@
     <nav class="navegacion" aria-label="Navegacion principal">
         <ul>
             <li><a href="listar.php">Ver respuestas de los encuestados</a></li>
-            <li><a href="index.html">Encuesta</a></li>
+            <li><a href="index.php">Encuesta</a></li>
             <li><a href="agregar.php">Agregar</a></li>
             <li><a href="eliminar.php">Eliminar</a></li>
             <li><a href="modificar.php">Modificar</a></li>
