@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
+    <main class="contenido">
         <h3>Inicio de sesión</h3>
         <form action="validar.php" method="POST">
             <label class="etiqueta">Usuario</label>
