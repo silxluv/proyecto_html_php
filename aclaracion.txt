@@ -1,0 +1,4 @@
+si van a usar esto (como si lo fueran a hacer :v), procuren usar xampp o yo que sé, de lo contrario
+no se podrán hacer las quesque pruebas :v. y si el interés tambien es el código fuente, ese
+sí se puede abrir por VSC, yo sé que no hay ningún archivo html pero en este proyecto se usaron
+cosas de html :D
