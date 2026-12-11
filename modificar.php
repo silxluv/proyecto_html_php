@@ -71,7 +71,7 @@
 <body>
     <h3>Editar una respuesta</h3>
 
-    <form method="POST">
+    <form method="POST" class="formulario">
         <label class="etiqueta">Edad</label>
         <input type="text" name="edad" value="<?= e($encuestado["edad"]) ?>" required>
         <label class="etiqueta">Sexo</label>

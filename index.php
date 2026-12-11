@@ -16,8 +16,9 @@
             <p>Esta encuesta tiene como objetivo saber qué tanto tiempo usan los jóvenes sus celulares</p>
             <p>Por ende, se te va a preguntar cosas como tu edad, las horas que
             pasas en apps productivas, no productivas y en general.</p>
-
+            
             <form action="listar.php" method="POST" class="formulario">
+                <img src="imagenes/Pangolin.png" class="imagen_pangolin" alt="">
                 <label class="etiqueta">Edad</label>
                 <input type="text" required>
                 <br><br>
