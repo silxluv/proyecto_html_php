@@ -1,5 +1,5 @@
 /* Se me hizo bonita esta fuente así que ahí va */
-@import url('https://fonts.googleapis.com/css2family=Fredoka:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit&display=swap');
 
 *{
     margin: 0;
@@ -11,7 +11,15 @@
 
 body{
     background-color: #f0d2ed;
-    font-family: 'Fredoka', sans-serif;
+    font-family: 'Outfit', sans-serif;
+}
+
+.contenido{
+    max-width: 700px;
+    margin: auto;
+    background: rgb(212, 197, 221);
+    padding: 30px;
+    border-radius: 15px;
 }
 
 button, .boton{
