@@ -11,11 +11,22 @@
     </main>
     <nav class="navegacion" aria-label="Navegacion principal">
         <ul>
-            <li><a href="listar.php">Ver respuestas de los encuestados</a></li>
-            <li><a href="index.php">Encuesta</a></li>
-            <li><a href="agregar.php">Agregar</a></li>
-            <li><a href="eliminar.php">Eliminar</a></li>
-            <li><a href="modificar.php">Modificar</a></li>
+            <li class="lista"><a href="listar.php">
+                Ver reportes de horas en el celular por grupo de edades
+                <span class="icono"><ion-icon name="home-outline"></ion-icon></span>
+            </a></li>
+            <li class="lista"><a href="index.php">
+                Ir a la encuesta
+                <span class="icono"><ion-icon name="survey-outline"></ion-icon></span>
+            </a></li>
+            <li class="lista"><a href="eliminar.php">
+                Eliminar una respuesta
+                <span class="icono"><ion-icon name="trash-outline"></ion-icon></span>
+            </a></li>
+            <li class="lista"><a href="modificar.php">
+                Modificar
+                <span class="icono"><ion-icon name="create-outline"></ion-icon></span>
+            </a></li>
         </ul>
     </nav>
 

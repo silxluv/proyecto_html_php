@@ -84,3 +84,31 @@ label, .etiqueta{
 .imagen_pangolin{
     width: 75px;
 }
+
+.lista{
+    border-radius: 10px;
+    margin: 5px;
+    background-color: #d1adc8;
+    padding: 10px;
+}
+
+.tabla{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tabla th, .tabla td{
+    border: 1px solid #4e1853;
+    padding: 10px;
+    text-align: left;
+}
+
+.encabezado{
+    background-color: #4e1853;
+    color: rgb(167, 143, 182);
+}
+
+.fila{
+    background-color: #4d133f;
+}
