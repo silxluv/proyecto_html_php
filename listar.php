@@ -25,7 +25,8 @@
 </head>
 <body>
     <div class="contenido">
-        <h3>Reporte de horas en el celular por grupo de edades</h3>
+        <img class="imagen_lya" src="imagenes/lya_en_el_celular.jpg" alt="">
+        <h3>Reporte de horas en el celular</h3>
     </div>
 </body>
 </html>

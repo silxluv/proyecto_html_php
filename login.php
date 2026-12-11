@@ -6,9 +6,10 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main>
+    <main class="contenido">
+        <img src="imagenes/Pangolin.png" alt="" class="imagen_pangolin">
         <h3>Inicio de sesión</h3>
-        <form action="validar.php" method="POST">
+        <form action="validar.php" method="POST" class="formulario">
             <label class="etiqueta">Usuario</label>
             <input type="text" name="usuario" required>
             <br><br>
