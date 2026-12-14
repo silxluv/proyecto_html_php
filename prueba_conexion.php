@@ -1,4 +1,10 @@
 <?php
     require_once "conexion.php";
-    echo "Conexión exitosa a MySQL";
+    
+    try{
+        $conexion->query("SELECT 1");
+        echo "Conexion exitosa a MySQL";
+    }catch(PDOException $e){
+        echo "No se puso conectar a MySQL";
+    }
 ?>
